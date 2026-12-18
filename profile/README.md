@@ -32,6 +32,7 @@ A Minecraft server on **the Sundered Sea**, a hand-built archipelago where every
 | Repo | What it does |
 |---|---|
 | [ucucraft-utils](https://github.com/ucucraft/ucucraft-utils) | Server rules: PvP, combat tagging, item limits and voice chat |
+| [ucucraft-auth](https://github.com/ucucraft/ucucraft-auth) | Registration and logins: a Telegram link for everyone, then password, Telegram approval or trusted IPs |
 | [ucucraft-tickets](https://github.com/ucucraft/ucucraft-tickets) | In-game support tickets, with staff replies from Minecraft or Telegram |
 | [ucucraft.github.io](https://github.com/ucucraft/ucucraft.github.io) | The wiki at ucucraft.github.io, rebuilt from the other repos |
 
