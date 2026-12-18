@@ -130,6 +130,8 @@ Every plugin shares the action bar with Weather's season line through the `ucucr
 
 Every repo uses the same three issue forms from this repo: **Bug**, **Feature** and **Testing** (something to test in game, or the results of a test run). Each one sets its label and issue type.
 
+Known bugs and what is still to test are listed in each repo's `TESTING.md`, one issue per entry. `scripts/sync_issues.py` in this repo opens the issues.
+
 ## Keeping this page current
 
 Update this page in the same change that adds, renames or retires a repo or moves a document. Contract and version changes go in the repository map instead.
