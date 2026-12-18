@@ -126,6 +126,10 @@ Auth and Tickets each need a Telegram bot of their own: Telegram lets only one p
 
 Every plugin shares the action bar with Weather's season line through the `ucucraft-actionbar` player metadata (see [the conventions](https://github.com/ucucraft/ucucraft-map/blob/main/CONVENTIONS.md#sharing-the-action-bar)).
 
+## Issues
+
+Every repo uses the same three issue forms from this repo: **Bug**, **Feature** and **Testing** (something to test in game, or the results of a test run). Each one sets its label and issue type.
+
 ## Keeping this page current
 
 Update this page in the same change that adds, renames or retires a repo or moves a document. Contract and version changes go in the repository map instead.

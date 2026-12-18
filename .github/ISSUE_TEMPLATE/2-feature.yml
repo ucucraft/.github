@@ -1,0 +1,42 @@
+name: Feature
+description: An idea for something new, or a change to how something works
+title: "[Feature] "
+labels: [feature]
+type: Feature
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's missing
+      description: What players or staff can't do today, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What it should do
+      description: Describe how it works from the player's side. Include commands, messages, items and where they show up (chat, action bar, menu).
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who it's for
+      multiple: true
+      options:
+        - Players
+        - Staff and moderators
+        - Server admins
+        - Developers
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Other ways to do it
+      description: Alternatives you considered, or how other servers solve it.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Sketches, references, which other plugins it touches. Names, permissions and messages follow the plugin conventions (CONVENTIONS.md in ucucraft-map).

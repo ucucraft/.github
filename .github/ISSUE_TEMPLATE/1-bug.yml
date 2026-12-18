@@ -1,0 +1,68 @@
+name: Bug
+description: Something in a plugin, the map or the wiki doesn't work as it should
+title: "[Bug] "
+labels: [bug]
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the open issues first. If the bug lets players get around logins, duplicate items or break into country land, don't post the details here: tell the staff privately.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Include the exact message, if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1. Join as a new player
+        2. Run /ticket create bug ...
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often
+      options:
+        - Every time
+        - Sometimes
+        - Once so far
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and server
+      description: The plugin version or commit, and which server (live, test or a scratch server).
+      placeholder: 0.9.0 (a1b2c3d) on the test server
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the world
+      description: World, coordinates or region, if it matters.
+      placeholder: world 120 64 -340, Heartland
+  - type: textarea
+    id: logs
+    attributes:
+      label: Server log
+      description: The lines around the problem from logs/latest.log, including any stack trace.
+      render: shell
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video
+      description: Drag files here.

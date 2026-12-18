@@ -1,0 +1,49 @@
+name: Testing
+description: Something that needs testing in game, or the results of a test run
+title: "[Testing] "
+labels: [testing]
+type: Testing
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Needs testing
+        - Test results
+    validations:
+      required: true
+  - type: input
+    id: subject
+    attributes:
+      label: What to test
+      description: The change, commit or pull request.
+      placeholder: Ticket types and the Telegram help desk (8a52ec4)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: The checks to run, or the section of the repo's TEST_PROTOCOL.md.
+      placeholder: |
+        - [ ] Open a bug ticket with a photo from Telegram
+        - [ ] Staff reply reaches the player in game
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Server (scratch, test or live), Paper build, client version and other plugins installed.
+      placeholder: Scratch server, Paper 26.4 build 61, client 26.4, with UcucraftAuth 0.9.0
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: For test results, what passed and what failed. Open a Bug for each failure and link it here.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Server log
+      render: shell

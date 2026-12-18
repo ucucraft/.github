@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Playing on the server and need help
+    url: https://ucucraft.github.io/mechanics/help/
+    about: Open a ticket in game with /ticket, or with the help desk bot in Telegram.
+  - name: Not sure which repository
+    url: https://github.com/ucucraft/.github/blob/main/NAVIGATION.md
+    about: The navigation page says where each part of the server lives.
