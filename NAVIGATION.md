@@ -29,7 +29,7 @@ One page to find your way around the UCUCraft repos: where to start, which repo 
 | Ships players build and sail | [BlockShips](https://github.com/ucucraft/BlockShips) | [README](https://github.com/ucucraft/BlockShips/blob/main/README.md) · [flight model](https://github.com/ucucraft/BlockShips/blob/main/docs/flight-model.md) |
 | PvP rules, combat tagging, item limits, voice chat | [ucucraft-utils](https://github.com/ucucraft/ucucraft-utils) | [README](https://github.com/ucucraft/ucucraft-utils/blob/main/README.md) |
 | Registration, logins, Telegram linking, login modes | [ucucraft-auth](https://github.com/ucucraft/ucucraft-auth) | [README](https://github.com/ucucraft/ucucraft-auth/blob/main/README.md) · [test protocol](https://github.com/ucucraft/ucucraft-auth/blob/main/TEST_PROTOCOL.md) |
-| Support tickets | [ucucraft-tickets](https://github.com/ucucraft/ucucraft-tickets) | [README](https://github.com/ucucraft/ucucraft-tickets/blob/main/README.md) |
+| Support tickets, ticket types, the Telegram help desk | [ucucraft-tickets](https://github.com/ucucraft/ucucraft-tickets) | [README](https://github.com/ucucraft/ucucraft-tickets/blob/main/README.md) · [types and routing](https://github.com/ucucraft/ucucraft-tickets/blob/main/src/main/resources/config.yml) |
 | The wiki: design, menu, hand-written pages | [ucucraft.github.io](https://github.com/ucucraft/ucucraft.github.io) | [README](https://github.com/ucucraft/ucucraft.github.io/blob/main/README.md) · [mechanics pages](https://github.com/ucucraft/ucucraft.github.io/tree/main/docs/mechanics) |
 | The wiki: generated model pages and the 3D viewer | [ucucraft-mobs](https://github.com/ucucraft/ucucraft-mobs) | [art/wiki.py](https://github.com/ucucraft/ucucraft-mobs/blob/main/art/wiki.py) · [art/wiki/](https://github.com/ucucraft/ucucraft-mobs/tree/main/art/wiki) |
 | This page and the organization profile | [.github](https://github.com/ucucraft/.github) | [NAVIGATION.md](https://github.com/ucucraft/.github/blob/main/NAVIGATION.md) · [profile](https://github.com/ucucraft/.github/blob/main/profile/README.md) |
@@ -119,9 +119,10 @@ World Events ─────► Countries, Items
 BlockShips ───────► Countries (ship eras)
 Natural Resources ► Map (baked climate raster)
 Wiki ─────────────► Mobs (models), Items, Weather, Farming (facts)
+Tickets ──────────► Auth (optional: who a Telegram user is)
 ```
 
-Auth stands alone, but it needs a Telegram bot of its own: Telegram lets only one program read a bot's updates, so it can't share the Tickets bot.
+Auth and Tickets each need a Telegram bot of their own: Telegram lets only one program read a bot's updates.
 
 Every plugin shares the action bar with Weather's season line through the `ucucraft-actionbar` player metadata (see [the conventions](https://github.com/ucucraft/ucucraft-map/blob/main/CONVENTIONS.md#sharing-the-action-bar)).
 
