@@ -19,7 +19,7 @@ One page to find your way around the UCUCraft repos: where to start, which repo 
 | Terrain, biomes, regions, ore provinces, trees | [ucucraft-map](https://github.com/ucucraft/ucucraft-map) | [project handoff](https://github.com/ucucraft/ucucraft-map/blob/main/PROJECT_HANDOFF.md) · [generator mod](https://github.com/ucucraft/ucucraft-map/blob/main/mod/README.md) |
 | Seasons, temperature, rain, fog, wind, weather events | [ucucraft-weather](https://github.com/ucucraft/ucucraft-weather) | [README](https://github.com/ucucraft/ucucraft-weather/blob/main/README.md) · [test protocol](https://github.com/ucucraft/ucucraft-weather/blob/main/docs/TEST_PROTOCOL.md) |
 | Which plants grow where, the climate map | [ucucraft-natural-resources](https://github.com/ucucraft/ucucraft-natural-resources) | [README](https://github.com/ucucraft/ucucraft-natural-resources/blob/main/README.md) · [plant table](https://github.com/ucucraft/ucucraft-natural-resources/blob/main/src/main/resources/config.yml) |
-| Scheduled events, Enderstone Blight | [ucucraft-worldevents](https://github.com/ucucraft/ucucraft-worldevents) | [README](https://github.com/ucucraft/ucucraft-worldevents/blob/main/README.md) |
+| Scheduled events, Enderstone Blight | [ucucraft-weather](https://github.com/ucucraft/ucucraft-weather) (was ucucraft-worldevents, archived) | [README](https://github.com/ucucraft/ucucraft-weather/blob/main/README.md#world-events-and-the-enderstone-blight) |
 | Countries, claims, diplomacy, eras, paths, vaults, raids | [ucucraft-countries](https://github.com/ucucraft/ucucraft-countries) | [docs](https://github.com/ucucraft/ucucraft-countries/blob/main/docs/README.md) · [config reference](https://github.com/ucucraft/ucucraft-countries/blob/main/docs/CONFIG.md) |
 | Professions, class scrolls, smithing, runes, minigames | [ucucraft-skills](https://github.com/ucucraft/ucucraft-skills) | [architecture](https://github.com/ucucraft/ucucraft-skills/blob/main/docs/architecture.md) · [class guides](https://github.com/ucucraft/ucucraft-skills/tree/main/docs) |
 | Crops, seeds, dishes and how they grow | [ucucraft-farming](https://github.com/ucucraft/ucucraft-farming) | [README](https://github.com/ucucraft/ucucraft-farming/blob/main/README.md) · [test protocol](https://github.com/ucucraft/ucucraft-farming/blob/main/TEST_PROTOCOL.md) |
@@ -103,7 +103,7 @@ Each repo also has a `README.md` (what it does, Commands, Permissions, Placehold
 - [docs/mechanics/index.md](https://github.com/ucucraft/ucucraft.github.io/blob/main/docs/mechanics/index.md): Mechanics pages (placeholders)
 - [docs/about.md](https://github.com/ucucraft/ucucraft.github.io/blob/main/docs/about.md): How the wiki is built
 
-Items, Natural Resources, World Events, Loot Chests, Utils and Tickets keep everything in their README.
+Items, Natural Resources, Loot Chests, Utils and Tickets keep everything in their README.
 
 ## How the plugins depend on each other
 
@@ -112,10 +112,9 @@ Arrows run from the plugin that uses something to the one that provides it. The 
 ```text
 Mobs ─────────────► Countries, Items, Weather, Natural Resources, Skills
 Farming ──────────► Items (required), Weather, Natural Resources
-Weather ──────────► Natural Resources, World Events, Dynmap
+Weather ──────────► Natural Resources, Countries, Items, Dynmap
 Skills ───────────► Countries, Items
 Items ────────────► Skills (blacksmith hammer)
-World Events ─────► Countries, Items
 BlockShips ───────► Countries (ship eras)
 Natural Resources ► Map (baked climate raster)
 Wiki ─────────────► Mobs (models), Items, Weather, Farming (facts)

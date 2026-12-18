@@ -13,7 +13,6 @@ A Minecraft server on **the Sundered Sea**, a hand-built archipelago where every
 | [ucucraft-map](https://github.com/ucucraft/ucucraft-map) | The Sundered Sea itself: Fabric terrain generation, regions, climate belts and ore provinces. Also home to the conventions, the repository map and the design handoffs |
 | [ucucraft-weather](https://github.com/ucucraft/ucucraft-weather) | Regional seasons, temperature, rain, fog and wind, weather systems that drift with the wind, and events such as eclipses, eruptions and tsunamis |
 | [ucucraft-natural-resources](https://github.com/ucucraft/ucucraft-natural-resources) | Plants grow by region and climate belt, and the climate map other plugins read |
-| [ucucraft-worldevents](https://github.com/ucucraft/ucucraft-worldevents) | Scheduled world events and Enderstone Blight ore deposits |
 
 **Playing on it**
 
