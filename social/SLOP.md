@@ -39,9 +39,11 @@ Facts: the kraken grips the hull and holds the ship; it winds up, slams a marked
 
 ## S3 Рейд
 
-> Якщо на твою країну йдуть рейдери, знай: ламати її можна, тільки поки хтось із вас поруч. Тому ти тікаєш за три чанки. Але земля відкрита ще п'ять хвилин, і рейдери ламають стіну. Тож наступного разу ви не тікаєте. Уся країна стоїть удома й не рухається. Бо хто довго не рухається, того сервер не рахує. Рейдери б'ють стіну, а вона не ламається. Але хтось чхає й крутить мишкою. Земля відкривається, рейдери вриваються. Але скрині для чужих замкнені завжди, а з блоків під час набігу нічого не випадає. За пів години стіна сама стане на місце, а країна зачиниться на дві години. Рейдери йдуть ні з чим. А ви стоїте далі. Можна пограти на УКУ-крафті.
+> Якщо на твою країну йдуть рейдери, знай: ламати її можна, тільки поки хтось із вас поруч. Тому ти тікаєш за сім чанків. Але земля відкрита ще п'ять хвилин, і рейдери ламають стіну. Тож наступного разу ви не тікаєте. Уся країна стоїть удома й не рухається. Бо хто довго не рухається, того сервер не рахує. Рейдери б'ють стіну, а вона не ламається. Але в них є пробивний заряд. Він бере навіть зачинену землю. Вибух! Скриня біля стіни ціла, але десята частина речей висипається. Рейдери хапають їх і тікають. За пів години стіна сама стане на місце, а країна зачиниться на дві години. Але речі ніхто не поверне. А ви стоїте далі. Можна пограти на УКУ-крафті.
 
-Facts: land is open only while a citizen who is not away is on it or within 3 chunks, and for 5 minutes after; a citizen who doesn't move, chat or build for 5 minutes counts as away; chests stay locked to raiders; raids drop nothing; damage is put back after 30 minutes and the country gets a 2-hour shield (wiki, Countries; shorts P02, P03).
+Rewritten on 2026-12-23 for the new raid rules (Countries `70bfdcb`).
+
+Facts: land is open only while a citizen who is not away is on it or within 7 chunks, and for 5 minutes after; a citizen who does nothing for 5 minutes counts as away; a breach charge works on closed land too (not in grace or under a shield), never breaks containers, but every container within 3 blocks spills 10% of its items once per raid; damage is put back after 30 minutes and the country gets a 2-hour shield, but spilled items are not returned (Countries `docs/CONFIG.md`, sections Raids and Breach charge).
 
 ## S4 Пірати
 
