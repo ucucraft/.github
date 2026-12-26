@@ -37,7 +37,7 @@ A Minecraft server on **the Sundered Sea**, a hand-built archipelago where every
 
 ## Working on it
 
-The plugins target Paper 26.4 build 61 and Java 25. Several build against their neighbours, so clone every repo side by side in one folder:
+The plugins target Paper 26.4.1 build 90 and Java 25. Several build against their neighbours, so clone every repo side by side in one folder:
 
 ```sh
 mkdir ucucraft && cd ucucraft
